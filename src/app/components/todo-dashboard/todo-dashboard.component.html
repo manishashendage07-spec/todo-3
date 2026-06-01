@@ -1,0 +1,20 @@
+
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <app-todo-form
+            (emitUpdateObj)="onUpdateObj($event)"
+            [getEditObj]="editObj"
+            (emitNewObj)="newObj($event)"
+            ></app-todo-form>
+        </div>
+        <div class="col-md-6">
+            <app-todo-list
+            (emitEditObj)="onTodoEdit($event)"
+            (emitRemoveObj)="onTodoRemove($event)"
+            [getTodos]="todosArr"
+            ></app-todo-list>
+        </div>
+    </div>
+</div>
