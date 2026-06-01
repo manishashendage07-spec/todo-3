@@ -41,7 +41,7 @@ export class TodoFormComponent implements OnInit, OnChanges {
       }
       this.emitNewObj.emit(NewObj)
       console.log(NewObj);
-      this.todoItem.nativeElement.todoItemValue = ''
+      this.todoItem.nativeElement.value = ''
 
     }
   }
